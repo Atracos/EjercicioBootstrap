@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Pública - Ejercicio Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        .carousel-item img { height: 400px; object-fit: cover; }
+        .feature-icon { font-size: 2rem; color: #0d6efd; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://placehold.co/40x40" alt="Logo" class="d-inline-block align-text-top">
+                MiMarca
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Servicios</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Web</a></li>
+                            <li><a class="dropdown-item" href="#">Marketing</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="admin.html">Ir a Admin</a></li>
+                </ul>
+
+                <form class="d-flex me-3" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Buscar</button>
+                </form>
+
+                <div class="dropdown">
+                    <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                        ES
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end">
+                        <li><a class="dropdown-item" href="#">EN - English</a></li>
+                        <li><a class="dropdown-item" href="#">FR - Français</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://placehold.co/1200x400/333/fff?text=Slide+1" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h1 class="animate__animated animate__bounceInDown">Bienvenido a nuestra Web</h1>
+                    <p>Diseño rápido y responsivo.</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://placehold.co/1200x400/555/fff?text=Slide+2" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h2>Soluciones Digitales</h2>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <div class="container my-5">
+        <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+                <h2>Sobre Nosotros</h2>
+                <p class="lead">Creamos experiencias digitales únicas utilizando las últimas tecnologías.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+            </div>
+            <div class="col-md-6">
+                <img src="https://placehold.co/600x400" class="img-fluid rounded shadow" alt="Sobre nosotros">
+            </div>
+        </div>
+
+        <div class="row text-center mb-5">
+            <div class="col-12 mb-3"><h3>Nuestras Ventajas</h3></div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="feature-icon mb-2">🚀</div>
+                        <h5 class="card-title">Velocidad</h5>
+                        <p class="card-text">Carga rápida optimizada.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="feature-icon mb-2">📱</div>
+                        <h5 class="card-title">Responsive</h5>
+                        <p class="card-text">Se adapta a móviles.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="feature-icon mb-2">🔒</div>
+                        <h5 class="card-title">Seguridad</h5>
+                        <p class="card-text">Protección de datos.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6 mb-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <div class="feature-icon mb-2">🛠️</div>
+                        <h5 class="card-title">Soporte</h5>
+                        <p class="card-text">Ayuda 24/7.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-5">
+            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#tab1" type="button">Historia</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#tab2" type="button">Equipo</button>
+                </li>
+            </ul>
+            <div class="tab-content p-4 border border-top-0" id="myTabContent">
+                <div class="tab-pane fade show active" id="tab1">
+                    <p>Contenido de la pestaña Historia: Fundada en 2024...</p>
+                </div>
+                <div class="tab-pane fade" id="tab2">
+                    <p>Contenido de la pestaña Equipo: Somos un grupo multidisciplinar...</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mb-5 bg-light p-4 rounded">
+            <div class="col-md-6 mb-3">
+                <h4>Acceso Clientes</h4>
+                <form>
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" class="form-control">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                </form>
+            </div>
+            <div class="col-md-6">
+                <img src="https://placehold.co/600x300/e9ecef/444?text=Mapa+Ubicación" class="img-fluid rounded" alt="Mapa">
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>Contacto</h5>
+                    <p>Calle Falsa 123<br>Madrid, España<br>info@ejemplo.com</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Enlaces</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Aviso Legal</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h5>Social</h5>
+                    <p>Síguenos en nuestras redes.</p>
+                </div>
+            </div>
+            <div class="text-center mt-3 pt-3 border-top border-secondary">
+                <small>&copy; 2024 Mi Empresa.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
